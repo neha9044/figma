@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    background: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.phone-frame {
+    width: 375px;
+    height: 812px;
+    background: white;
+    border-radius: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    position: relative;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+/* Status Bar */
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px 0;
+    margin: 0 -20px;
+}
+
+.time {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.status-icons {
+    display: flex;
+    gap: 5px;
+}
+
+.signal, .wifi, .battery {
+    width: 17px;
+    height: 12px;
+    background: #000;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.app-icon {
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #007AFF 0%, #0055FF 100%);
+    border-radius: 6px;
+    position: relative;
+}
+
+.app-icon::before {
+    content: '✓';
+    position: absolute;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.app-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #000;
+}
+
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #4a4a4a 0%, #2a2a2a 100%);
+    border-radius: 50%;
+    position: relative;
+}
+
+.profile-pic::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+}
+
+/* Filter Tabs */
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.tab {
+    padding: 8px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s;
+}
+
+.tab.active {
+    background: #f0f0f0;
+    color: #000;
+}
+
+/* Tasks Container */
+.tasks-container {
+    height: 520px;
+    overflow-y: auto;
+    padding-bottom: 20px;
+}
+
+.tasks-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Section */
+.section {
+    margin-bottom: 24px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.count {
+    font-size: 13px;
+    color: #666;
+    font-weight: 400;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #666;
+    cursor: pointer;
+    padding: 4px 8px;
+    line-height: 1;
+}
+
+/* Task Card */
+.task-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #d0d0d0;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.task-checkbox.checked {
+    background: #000;
+    border-color: #000;
+    position: relative;
+}
+
+.task-checkbox.checked::after {
+    content: '✓';
+    position: absolute;
+    color: white;
+    font-size: 12px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.task-content {
+    flex: 1;
+}
+
+.task-name {
+    font-size: 15px;
+    font-weight: 500;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.task-time {
+    font-size: 13px;
+    color: #999;
+}
+
+.flag-icon {
+    font-size: 16px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    background: #000;
+    border-radius: 30px;
+    padding: 12px 20px;
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    position: relative;
+}
+
+.nav-item.active::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    background: #333;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    position: relative;
+}
+
+.nav-icon.home::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border: 2px solid white;
+    border-radius: 4px;
+    top: 6px;
+    left: 3px;
+}
+
+.nav-icon.home::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 8px solid white;
+    top: 0;
+    left: 2px;
+}
+
+.nav-icon.list::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 2px;
+    background: white;
+    top: 6px;
+    left: 4px;
+    box-shadow: 0 6px 0 white, 0 12px 0 white;
+}
+
+.nav-icon.edit::before {
+    content: '✎';
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    top: 2px;
+    left: 2px;
+}
+
+.nav-icon.calendar::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 14px;
+    border: 2px solid white;
+    border-radius: 3px;
+    top: 6px;
+    left: 4px;
+}
+
+.nav-icon.calendar::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 2px;
+    background: white;
+    top: 10px;
+    left: 6px;
+    box-shadow: 0 4px 0 white;
+}
+
+.nav-icon.settings::before {
+    content: '⚙';
+    position: absolute;
+    color: white;
+    font-size: 20px;
+    top: 2px;
+    left: 2px;
+}
+
+/* Home Indicator */
+.home-indicator {
+    width: 134px;
+    height: 5px;
+    background: #000;
+    border-radius: 3px;
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Master - Tasks</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="phone-frame">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span class="time">9:41</span>
+            <div class="status-icons">
+                <span class="signal"></span>
+                <span class="wifi"></span>
+                <span class="battery"></span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <div class="header-left">
+                <div class="app-icon"></div>
+                <span class="app-name">Task master</span>
+            </div>
+            <div class="profile-pic"></div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+            <button class="tab active">All tasks</button>
+            <button class="tab">Today</button>
+            <button class="tab">week</button>
+            <button class="tab">Month</button>
+        </div>
+
+        <!-- Tasks Container -->
+        <div class="tasks-container">
+            <!-- Completed Section -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <span>Completed</span>
+                        <span class="count">1</span>
+                    </div>
+                    <button class="menu-btn">⋯</button>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox checked"></div>
+                    <div class="task-content">
+                        <div class="task-name">Morning workout—</div>
+                        <div class="task-time">Tuesday, 6:30 AM - 7:00 AM</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pending Section -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <span>Pending</span>
+                        <span class="count">3</span>
+                    </div>
+                    <button class="menu-btn">⋯</button>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Review project proposal</div>
+                        <div class="task-time">Tuesday, 11:00 AM - 11:45 AM</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Follow up with client</div>
+                        <div class="task-time">Wednesday, 2:00 PM - 2:30 PM</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+            </div>
+
+            <!-- To do Section -->
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <span>To do</span>
+                        <span class="count">3</span>
+                    </div>
+                    <button class="menu-btn">⋯</button>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Reply to emails</div>
+                        <div class="task-time">Tuesday, 9:00 AM - 9:30 AM</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Schedule a team meeting</div>
+                        <div class="task-time">Wednesday, 10:00 AM - 10:20 AM</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Update project timeline</div>
+                        <div class="task-time">Thursday, 1:00 PM - 1:45 PM</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+                <div class="task-card">
+                    <div class="task-checkbox"></div>
+                    <div class="task-content">
+                        <div class="task-name">Organize workspace</div>
+                    </div>
+                    <div class="flag-icon">🚩</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <button class="nav-item active">
+                <div class="nav-icon home"></div>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon list"></div>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon edit"></div>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon calendar"></div>
+            </button>
+            <button class="nav-item">
+                <div class="nav-icon settings"></div>
+            </button>
+        </div>
+
+        <!-- Home Indicator -->
+        <div class="home-indicator"></div>
+    </div>
+</body>
+</html>
